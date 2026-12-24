@@ -2,20 +2,25 @@
 
 import { FaHtml5, FaJs, FaReact, FaFigma, FaVuejs, FaSass, FaGit, FaBootstrap, FaCss3Alt } from "react-icons/fa";
 import { SiTailwindcss, SiNextdotjs, SiNuxtdotjs, SiTypescript, SiWebpack, SiAdobexd, SiGithub } from "react-icons/si";
-import { FiBriefcase, FiBookOpen, FiCode, FiUser } from "react-icons/fi";
+import { SiPython, SiOdoo, SiPostgresql, SiOpenai } from "react-icons/si";
+import { TbApi, TbFileTypeXml } from "react-icons/tb";
+import { FiBriefcase, FiBookOpen, FiCode, FiUser, FiArrowUpRight, FiCheck } from "react-icons/fi";
 import { motion } from "framer-motion";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import SectionHeading from "@/components/SectionHeading";
 
 const about = {
   title: "About me",
-  description: "Get a deeper look into who I am beyond my professional skills.",
+  description:
+    "I'm a software developer with 4+ years of experience building web applications and ERP solutions. I'm currently going deep into Odoo, customizing and extending it to fit real business workflows, and I use AI tools professionally to work faster and smarter.",
   info: [
     { fieldName: "Name", fieldValue: "Sewar Siyam" },
     { fieldName: "Phone", fieldValue: "+970 568 833 020" },
-    { fieldName: "Experience", fieldValue: "3+ Years" },
+    { fieldName: "Role", fieldValue: "Software Developer" },
+    { fieldName: "Experience", fieldValue: "4+ Years" },
+    { fieldName: "Focus", fieldValue: "Odoo ERP & Web Apps" },
     { fieldName: "Email", fieldValue: "sewarsiyam1@gmail.com" },
-    { fieldName: "Freelance", fieldValue: "Available" },
+    { fieldName: "Availability", fieldValue: "Full-time & Freelance" },
     { fieldName: "Languages", fieldValue: "English, Arabic" },
   ],
 };
@@ -24,6 +29,27 @@ const experience = {
   title: "Experience",
   description: "A glimpse into my professional journey and past roles.",
   items: [
+    {
+      company: "Odoo ERP: hands-on projects & intensive training",
+      position: "Odoo Developer",
+      duration: "Present",
+      highlights: [
+        "Customizing Odoo to fit the company's workflows",
+        "Building new modules and features",
+        "Turning department requirements into technical solutions",
+        "Building reports and dashboards, and connecting systems",
+        "Database management (PostgreSQL) and integration via APIs",
+        "Fixing issues, improving performance, and supporting and training users",
+      ],
+    },
+    {
+      company: "Lancer: Pay Formula project",
+      position: "Full Stack Developer",
+      highlights: [
+        "Built both the front-end and the back-end of the Pay Formula platform",
+      ],
+      link: "",
+    },
     { company: "Sadeim Company", position: "Front-end Developer", duration: "Mar, 2024 - Present" },
     { company: "Freelancer", position: "Front-end Developer", duration: "Mar, 2024 - Present" },
     { company: "C.W. Company", position: "Front-end Developer", duration: "Aug, 2023 - Mar, 2024" },
@@ -52,8 +78,14 @@ const education = {
 
 const skills = {
   title: "My Skills",
-  description: "A showcase of the technical skills I bring to the table.",
+  description: "The technical skills and tools I bring to the table.",
   skillsList: [
+    { icon: <SiOdoo />, name: "Odoo" },
+    { icon: <SiPython />, name: "Python" },
+    { icon: <SiPostgresql />, name: "PostgreSQL" },
+    { icon: <TbFileTypeXml />, name: "XML" },
+    { icon: <TbApi />, name: "REST APIs" },
+    { icon: <SiOpenai />, name: "AI Tools" },
     { icon: <FaHtml5 />, name: "HTML 5" },
     { icon: <FaCss3Alt />, name: "CSS 3" },
     { icon: <FaJs />, name: "JavaScript" },
@@ -110,11 +142,11 @@ const Resume = () => {
       <Tabs defaultValue="experience" className="flex flex-col xl:flex-row gap-12 xl:gap-16">
         <div className="xl:w-[380px] xl:shrink-0 xl:sticky xl:top-32 xl:self-start">
           <SectionHeading
-            index="01"
+            index="02"
             eyebrow="Resume"
             title="Why hire"
             highlight="me?"
-            description="Discover what sets me apart and how I can add value to your team."
+            description="Software developer with 4+ years of experience, Odoo ERP expertise and an AI-powered workflow."
             className="mb-8 xl:mb-10"
           />
           <TabsList className="grid grid-cols-2 xl:grid-cols-1 w-full gap-3">
@@ -138,15 +170,39 @@ const Resume = () => {
             <Timeline
               items={experience.items}
               render={(item) => (
-                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-                  <div>
-                    <h4 className="font-display text-xl font-semibold">{item.position}</h4>
-                    <p className="mt-1 flex items-center gap-2 text-muted">
-                      <span className="h-1.5 w-1.5 rounded-full bg-coral" />
-                      {item.company}
-                    </p>
+                <div>
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                    <div>
+                      <h4 className="font-display text-xl font-semibold">{item.position}</h4>
+                      <p className="mt-1 flex items-center gap-2 text-muted">
+                        <span className="h-1.5 w-1.5 rounded-full bg-coral shrink-0" />
+                        {item.company}
+                      </p>
+                    </div>
+                    {item.duration && (
+                      <span className="chip self-start sm:self-center text-accent border-accent/30">{item.duration}</span>
+                    )}
                   </div>
-                  <span className="chip self-start sm:self-center text-accent border-accent/30">{item.duration}</span>
+                  {item.highlights && (
+                    <ul className="mt-4 grid gap-2">
+                      {item.highlights.map((h) => (
+                        <li key={h} className="flex items-start gap-2.5 text-sm text-fg/80">
+                          <FiCheck className="mt-1 shrink-0 text-accent" />
+                          {h}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {item.link && (
+                    <a
+                      href={item.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-flex items-center gap-1.5 font-mono text-sm text-accent hover:underline"
+                    >
+                      View project <FiArrowUpRight />
+                    </a>
+                  )}
                 </div>
               )}
             />

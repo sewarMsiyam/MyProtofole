@@ -143,7 +143,7 @@ const Work = () => {
     <div className="container mx-auto">
       <div className="flex flex-col xl:flex-row xl:items-end xl:justify-between">
         <SectionHeading
-          index="02"
+          index="03"
           eyebrow="Selected work"
           title="Things I've"
           highlight="built."

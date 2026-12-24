@@ -24,9 +24,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
-  title: "Sewar Siyam — Front-end Developer",
+  title: "Sewar Siyam | Software Developer, Odoo ERP & Web",
   description:
-    "Portfolio of Sewar Siyam, a front-end developer crafting user-friendly, visually appealing web interfaces with React, Next.js, Vue and Tailwind CSS.",
+    "Sewar Siyam is a software developer with 4+ years of experience in Odoo ERP development (Python, PostgreSQL, XML, APIs), full stack and front-end web apps (React, Next.js, Vue), who uses AI tools professionally.",
 };
 
 export default function RootLayout({ children }) {
