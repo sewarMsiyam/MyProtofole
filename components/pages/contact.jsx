@@ -50,11 +50,11 @@ const Contact = () => {
           {/* left: pitch + info */}
           <div className="flex flex-col">
             <SectionHeading
-              index="03"
+              index="04"
               eyebrow="Contact"
               title="Let's work"
               highlight="together."
-              description="Have a project in mind or just want to say hi? My inbox is always open — I'll get back to you as soon as possible."
+              description="Hiring for a software, Odoo or front-end role, or have a project in mind? My inbox is always open, and I'll get back to you as soon as possible."
               className="mb-10"
             />
             <ul className="flex flex-col gap-4">

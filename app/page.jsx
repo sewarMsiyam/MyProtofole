@@ -10,11 +10,12 @@ import Photo from "@/components/Photo";
 import Stats from "@/components/Stats";
 import Typewriter from "@/components/Typewriter";
 import SkillsMarquee from "@/components/SkillsMarquee";
+import Expertise from "@/components/pages/expertise";
 import Resume from "@/components/pages/resume";
 import Work from "@/components/pages/work";
 import Contact from "@/components/pages/contact";
 
-const roles = ["Front-end Developer", "React & Next.js Lover", "UI Craftswoman", "Vue & Nuxt Builder"];
+const roles = ["Software Developer", "Odoo ERP Developer", "Full Stack Developer", "AI-Powered Engineer"];
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -62,7 +63,7 @@ const Home = () => {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
                   <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-accent" />
                 </span>
-                Available for freelance work
+                Open to full-time & freelance roles
               </motion.div>
 
               <motion.p variants={fadeUp} custom={1} className="mt-8 font-mono text-muted">
@@ -79,8 +80,10 @@ const Home = () => {
               </motion.div>
 
               <motion.p variants={fadeUp} custom={4} className="mt-6 text-muted text-lg max-w-[520px] mx-auto xl:mx-0">
-                I excel at creating user-friendly and visually appealing interfaces, and I have experience with a
-                variety of programming languages and technologies.
+                Software developer with <span className="text-fg font-medium">4+ years</span> of experience building web
+                apps and <span className="text-fg font-medium">ERP solutions</span>. I customize and extend{" "}
+                <span className="text-accent font-medium">Odoo</span> with Python, PostgreSQL and APIs, and I use AI
+                tools every day to deliver faster without cutting corners.
               </motion.p>
 
               <motion.div
@@ -134,7 +137,11 @@ const Home = () => {
 
       <SkillsMarquee />
 
-      <section id="resume" className="pt-28 pb-16">
+      <section id="expertise" className="pt-28 pb-16">
+        <Expertise />
+      </section>
+
+      <section id="resume" className="py-16">
         <Resume />
       </section>
 

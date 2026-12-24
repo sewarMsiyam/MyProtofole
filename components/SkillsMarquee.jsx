@@ -1,7 +1,11 @@
 import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaVuejs, FaSass, FaFigma, FaBootstrap, FaGitAlt } from "react-icons/fa";
-import { SiTailwindcss, SiNextdotjs, SiNuxtdotjs, SiTypescript } from "react-icons/si";
+import { SiTailwindcss, SiNextdotjs, SiNuxtdotjs, SiTypescript, SiOdoo, SiPython, SiPostgresql, SiOpenai } from "react-icons/si";
 
 const items = [
+  { icon: <SiOdoo />, name: "Odoo" },
+  { icon: <SiPython />, name: "Python" },
+  { icon: <SiPostgresql />, name: "PostgreSQL" },
+  { icon: <SiOpenai />, name: "AI Tools" },
   { icon: <FaHtml5 />, name: "HTML5" },
   { icon: <FaCss3Alt />, name: "CSS3" },
   { icon: <FaJs />, name: "JavaScript" },
@@ -21,7 +25,7 @@ const SkillsMarquee = () => {
   return (
     <div className="relative py-6 border-y border-line/10 bg-fg/[0.02] -rotate-1 overflow-hidden">
       <div className="marquee-mask overflow-hidden">
-        <ul className="flex w-max animate-marquee hover:[animation-play-state:paused]">
+        <ul className="flex w-max animate-marquee [animation-duration:55s] hover:[animation-play-state:paused]">
           {[...items, ...items].map((item, i) => (
             <li
               key={i}

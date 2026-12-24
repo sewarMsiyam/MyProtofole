@@ -4,9 +4,9 @@ import CountUp from "react-countup";
 import { motion } from "framer-motion";
 
 const stats = [
-  { num: 3, suffix: "+", text: "Years of experience" },
+  { num: 4, suffix: "+", text: "Years of experience" },
   { num: 24, suffix: "+", text: "Projects completed" },
-  { num: 8, suffix: "", text: "Technologies mastered" },
+  { num: 15, suffix: "+", text: "Technologies & tools" },
   { num: 233, suffix: "", text: "Code commits" },
 ];
 

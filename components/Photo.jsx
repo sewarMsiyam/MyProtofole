@@ -3,14 +3,14 @@
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { FaReact, FaVuejs } from "react-icons/fa";
-import { SiNextdotjs, SiTailwindcss } from "react-icons/si";
+import { FaReact } from "react-icons/fa";
+import { SiNextdotjs, SiOdoo, SiPython } from "react-icons/si";
 
 const floatingBadges = [
-  { icon: <FaReact />, label: "React", className: "top-[8%] -left-2 xl:-left-6", delay: "0s" },
-  { icon: <SiNextdotjs />, label: "Next.js", className: "top-[18%] -right-2 xl:-right-4", delay: "-1.5s" },
-  { icon: <SiTailwindcss />, label: "Tailwind", className: "bottom-[22%] -left-4 xl:-left-10", delay: "-3s" },
-  { icon: <FaVuejs />, label: "Vue", className: "bottom-[10%] -right-2 xl:right-0", delay: "-4.5s" },
+  { icon: <SiOdoo />, label: "Odoo", className: "top-[8%] -left-2 xl:-left-6", delay: "0s" },
+  { icon: <SiPython />, label: "Python", className: "top-[18%] -right-2 xl:-right-4", delay: "-1.5s" },
+  { icon: <FaReact />, label: "React", className: "bottom-[22%] -left-4 xl:-left-10", delay: "-3s" },
+  { icon: <SiNextdotjs />, label: "Next.js", className: "bottom-[10%] -right-2 xl:right-0", delay: "-4.5s" },
 ];
 
 const blobShape = "42% 58% 70% 30% / 45% 45% 55% 55%";
